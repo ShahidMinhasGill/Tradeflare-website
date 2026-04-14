@@ -11,7 +11,7 @@ function Footer() {
                 <div className='row d-flex justify-content-center pt-5'>
                     <div className='col-12'>
                         <div href="#home" className='logobrand text-white'>
-                            TRADEFLARE LTD <br />
+                            TRADEFLARE <br />
                             <span className=' col-4 arbitech-box ' style={{ marginBottom: "150px" }}> Digital Services Company</span>
                         </div>
 
@@ -31,20 +31,20 @@ function Footer() {
 
                     </div>
                     <div className='col-md-5 col-11 text-white text-start mt-4'>
-                        <h2 className='footer-h2'>About TRADEFLARE LTD</h2>
+                        <h2 className='footer-h2'>About TRADEFLARE</h2>
                         <p className='footer-pp'>
-                            Tradeflare Ltd specializes in Blockchain development, Web applications, and Node.js solutions, delivering scalable and modern digital products using cutting-edge technologies.                      </p>
+                            Tradeflare specializes in Blockchain development, Web applications, and Node.js solutions, delivering scalable and modern digital products using cutting-edge technologies.                      </p>
 
                     </div>
                     <div className='col-md-7 col-10 d-flex justify-content-end mt-4' >
                         <div id="footer-grid">
                             <div id="left-footer-section" className="footer-section">
                                 <div className="footer-information text-white text-start">
-                                    <p className='footer-p'><MdLocationOn style={{ color: "white" }} size={30} />&nbsp;&nbsp;5 South Charlotte Street, Edinburgh, EH2 4AN
+                                    <p className='footer-p'><MdLocationOn style={{ color: "white" }} size={30} />5 South Charlotte Street, Edinburgh, EH2 4AN
                                    
                                     <br/> United Kingdom</p>
-                                    <p className='footer-p'><MdCall style={{ color: "white" }} size={30} />&nbsp;&nbsp;+44 7307 692707</p>
-                                    <p className='footer-p'><MdEmail style={{ color: "white" }} size={30} />&nbsp;&nbsp;tradeflare515@gmail.com</p>
+                                    <p className='footer-p'><MdCall style={{ color: "white" }} size={30} />&nbsp;+44 7307 692707</p>
+                                    <p className='footer-p'><MdEmail style={{ color: "white" }} size={30} />&nbsp;tradeflare515@gmail.com</p>
                                     {/* <p className='footer-p'><MdOutlineAccessTimeFilled style={{ color: "white" }} size={30} />&nbsp;&nbsp;10:00 AM – 6:00 PM</p> */}
                                     {/* <p className='footer-p'><a href='' style={{ color: "white",textDecoration: "none" }}><RiExternalLinkLine style={{ color: "white" }} size={30}/>&nbsp;&nbsp;www.arbitechsolutions.org</a></p> */}
                                     {/* jjj */}

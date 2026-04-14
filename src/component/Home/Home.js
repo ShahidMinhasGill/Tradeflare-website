@@ -28,7 +28,7 @@ Our focus is on creating scalable, user-friendly, and visually appealing interfa
 
                     <div class="button-container-2">
                         <span class="mas">Get In Touch</span>
-                        <ReactWhatsapp number="+447307692707" message="Hello Tradeflare Ltd, I would like to discuss a project." style={{ backgroundColor: "transparent" }} />
+                        <ReactWhatsapp number="+447307692707" message="Hello Tradeflare , I would like to discuss a project." style={{ backgroundColor: "transparent" }} />
                         {/* <a href='https://wa.me/+92 303 6954689'>
                             <button type="button" name="Hover">Contact Me</button>
                             </a> */}
