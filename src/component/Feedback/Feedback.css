@@ -1,5 +1,5 @@
 .feedbackhome-h4{
-    font-family: "Poppins",sans-serif;
+    font-family: 'Inter', sans-serif;
     font-weight: 700;
     font-size: 25px;
     opacity: 1;
@@ -32,7 +32,7 @@
 
   .bg_move h1 {
     font-size: 5rem;
-    font-family: sans-serif;
+    font-family: 'Inter', sans-serif;
     font-weight: 600;
 
   }

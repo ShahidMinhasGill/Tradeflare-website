@@ -54,7 +54,10 @@ function Footer() {
                         </div>
                     </div>
                     <div className='col-12 mt-4 pb-2'>
-                        <p className='text-white footer-p1'>Copyright © 2026 All Rights Reserved by <span style={{ color: "rgb(0,177,255)" }}>TRADEFLARE LTD</span>.</p>
+                        <p className='text-white footer-p1'>Copyright © 2026 All Rights Reserved by <span style={{ color: "rgb(0,177,255)" }}>TRADEFLARE LTD</span>.
+                        <br/>
+Tradeflare Ltd is a registered company in the United Kingdom.
+                        </p>
                     </div>
                 </div>
             </div>

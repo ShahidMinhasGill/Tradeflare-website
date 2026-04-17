@@ -88,7 +88,7 @@ footer#footer-2-cols div#copyright-information div#footer-logo {
 }
 
 footer#footer-2-cols div#footer-search input {
-    font-family: "Open Sans", sans-serif;
+    font-family: 'Inter', sans-serif;
     border: 2px solid #999999;
     background: #2a2a2a;
     outline: none;
@@ -97,7 +97,7 @@ footer#footer-2-cols div#footer-search input {
 }
 
 footer#footer-2-cols div#footer-search button {
-    font-family: "Open Sans", sans-serif;
+    font-family: 'Inter', sans-serif;
     border: 2px solid #999999;
     background: transparent;
     color: #cecece;
