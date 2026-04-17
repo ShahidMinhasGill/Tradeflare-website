@@ -44,7 +44,7 @@ function Footer() {
                                    
                                     <br/> United Kingdom</p>
                                     <p className='footer-p'><MdCall style={{ color: "white" }} size={30} />&nbsp;+44 7307 692707</p>
-                                    <p className='footer-p'><MdEmail style={{ color: "white" }} size={30} />&nbsp;tradeflare515@gmail.com</p>
+                                    <p className='footer-p'><MdEmail style={{ color: "white" }} size={30} />&nbsp;support@trade-flare.com</p>
                                     {/* <p className='footer-p'><MdOutlineAccessTimeFilled style={{ color: "white" }} size={30} />&nbsp;&nbsp;10:00 AM – 6:00 PM</p> */}
                                     {/* <p className='footer-p'><a href='' style={{ color: "white",textDecoration: "none" }}><RiExternalLinkLine style={{ color: "white" }} size={30}/>&nbsp;&nbsp;www.arbitechsolutions.org</a></p> */}
                                     {/* jjj */}
